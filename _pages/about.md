@@ -26,7 +26,7 @@ Du, Z., & **Liu, X.** (corresponding author) (2026). [“Signal Transmission” 
 Sun, Y., **Liu, X.**, Huang, X., & Qi, X. (2026). How Data Marketization Promotes Corporate Data Assetization. Under review at *Applied Economics Letters*.
 
 
-## Selected Publications
+## Publications
 
 - Zou, Z., **Liu, X.**, Wang, M., & Yang, X. (2023). [Insight into Digital Finance and Fintech: A Bibliometric and Content Analysis.](https://www.sciencedirect.com/science/article/abs/pii/S0160791X2300026X) *Technology in Society*, 73, 102221.
 
