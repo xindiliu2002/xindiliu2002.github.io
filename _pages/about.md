@@ -9,15 +9,22 @@ redirect_from:
 
 I am a master's student in Industrial Economics at the School of Economics and Management, University of Chinese Academy of Sciences.
 
-My research interests are **empirical industrial organization**, **labor economics**, and **corporate finance**. I am particularly interested in how digital technologies  reshape firm behavior, market structure, and economic outcomes.
+My research interests lie in **empirical industrial organization, labor economics, and corporate finance**, with a particular focus on the digital economy. I am interested in how digital technologies, regulatory policies, and institutional changes shape firm behavior, market structure, and economic outcomes.
 
-My current research examines whether data privacy regulation increases market concentration, using the GDPR as an empirical setting. I am also working on projects related to managerial disclosure, investment efficiency, digital finance, and Employment Volatility.
+My current research examines data privacy regulation and market concentration, artificial intelligence adoption and employment dynamics, innovation policy and technological change, and the economic implications of data marketization.
 
 ## Working Paper
 
-Du, Z., & **Liu, X**.**(corresponding author)** (2026). [“Signal Transmission” or “Tone Manipulation”? Managerial Excessive Tone and Investment Efficiency in China](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6630598) . SSRN Working Paper.
+## Working Papers
 
-**Liu, X**., Chang, H., & Lu, S. (2026). Artificial Intelligence Adoption, Occupational Reallocation, and Firm-Level Employment Volatility: Micro-Level Evidence from Chinese A-Share Listed Firms. Working Paper.
+**Liu, X.**, & Huang, X. (2026). Mission-Oriented Innovation Policy and the Direction of Urban Technological Innovation: Evidence from China’s National New Generation Artificial Intelligence Innovation and Development Pilot Zones. Working Paper.
+
+**Liu, X.**, Chang, H., & Lu, S. (2026). Artificial Intelligence Adoption, Occupational Reallocation, and Firm-Level Employment Volatility: Micro-Level Evidence from Chinese A-Share Listed Firms. Working Paper.
+
+Du, Z., & **Liu, X.** (corresponding author) (2026). [“Signal Transmission” or “Tone Manipulation”? Managerial Excessive Tone and Investment Efficiency in China](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6630598). SSRN Working Paper.
+
+Sun, Y., **Liu, X.**, Huang, X., & Qi, X. (2026). How Data Marketization Promotes Corporate Data Assetization. Under review at *Applied Economics Letters*.
+
 
 ## Selected Publications
 
