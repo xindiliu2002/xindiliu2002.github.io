@@ -20,14 +20,16 @@ Zou, Z., Zhang, Y., **Liu, X.**, Li, X., & Wang, M. (2024).
 
 ## Working Papers
 
-Du, Z., & **Liu, X.**(corresponding author) (2026).  
-“Signal Transmission” or “Tone Manipulation”? Managerial Excessive Tone and Investment Efficiency in China.  
-SSRN Working Paper.  
-[SSRN link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6630598)
+## Working Papers
 
-**Liu, X.**, Chang, H., & Lu, S. (2026). 
-“Artificial Intelligence Adoption, Occupational Reallocation, and Firm-Level Employment Volatility: Micro-Level Evidence from Chinese A-Share Listed Firms”. 
-Working Paper.
+**Liu, X.**, & Huang, X. (2026). Mission-Oriented Innovation Policy and the Direction of Urban Technological Innovation: Evidence from China’s National New Generation Artificial Intelligence Innovation and Development Pilot Zones. Working Paper.
+
+**Liu, X.**, Chang, H., & Lu, S. (2026). Artificial Intelligence Adoption, Occupational Reallocation, and Firm-Level Employment Volatility: Micro-Level Evidence from Chinese A-Share Listed Firms. Working Paper.
+
+Du, Z., & **Liu, X.** (corresponding author) (2026). [“Signal Transmission” or “Tone Manipulation”? Managerial Excessive Tone and Investment Efficiency in China](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6630598). SSRN Working Paper.
+
+Sun, Y., **Liu, X.**, Huang, X., & Qi, X. (2026). How Data Marketization Promotes Corporate Data Assetization. Under review at *Applied Economics Letters*.
+
 
 ## Research in Progress
 
