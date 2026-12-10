@@ -13,8 +13,6 @@ My research interests lie in **empirical industrial organization, labor economic
 
 My current research examines data privacy regulation and market concentration, artificial intelligence adoption and employment dynamics, innovation policy and technological change, and the economic implications of data marketization.
 
-## Working Paper
-
 ## Working Papers
 
 **Liu, X.**, & Huang, X. (2026). Mission-Oriented Innovation Policy and the Direction of Urban Technological Innovation: Evidence from China’s National New Generation Artificial Intelligence Innovation and Development Pilot Zones. Working Paper.
