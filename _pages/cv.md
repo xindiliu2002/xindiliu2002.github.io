@@ -7,7 +7,7 @@ redirect_from:
   - /resume.html
 ---
 
-You can download my CV here:
+You can download my CV here: [Download CV (PDF)](/files/xindi_liu_CV3.pdf)
 
 
 
