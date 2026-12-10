@@ -15,7 +15,7 @@ My current research examines data privacy regulation and market concentration, a
 
 ## Working Papers
 
-**Liu, X.**, & Huang, X. (2026). Mission-Oriented Innovation Policy and the Direction of Urban Technological Innovation: Evidence from China’s National New Generation Artificial Intelligence Innovation and Development Pilot Zones. Working Paper.
+**Liu, X.**, Li, J., Zhang, X., & Huang, X. (2026). Mission-Oriented Innovation Policy and the Direction of Urban Technological Innovation: Evidence from China’s AI Zones. Working Paper.
 
 **Liu, X.**, Chang, H., & Lu, S. (2026). Artificial Intelligence Adoption, Occupational Reallocation, and Firm-Level Employment Volatility: Micro-Level Evidence from Chinese A-Share Listed Firms. Working Paper.
 
